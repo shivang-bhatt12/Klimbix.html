@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Details</title>
+</head>
+<body>
+
+  <h1>Student Information</h1>
+  <p><strong>Name:</strong> Shivang Bhatt</p>
+  <p><strong>Roll No:</strong> 26052352</p>
+  <p><strong>Course:</strong> B.Tech</p>
+  <p><strong>Section:</strong> B5</p>
+
+</body>
+</html>
